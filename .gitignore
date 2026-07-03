@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+
+dist/
+build/
+
+server/uploads/
+server/logs/
+
+.DS_Store
+*.log
+
+# Old typo folder — delete manually if still present
+cient/
